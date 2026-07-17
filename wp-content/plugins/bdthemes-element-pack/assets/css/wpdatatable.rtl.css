@@ -1,0 +1,1 @@
+.wpDataTablesWrapper table.wpDataTable:not(.responsive) tr td{text-overflow:clip;white-space:normal}@media (max-width:767px){.wpDataTables{overflow-x:auto}}
